@@ -15,7 +15,7 @@ By visualizing the characteristic system response this tool offers:
 
 ## Set up your quad
 Best practice for the initial settings is: 
-* set the filters as required by your setup (there is lots of content on this topic on the internet, try Joshuar Bardwell’s youtube channel to start)
+* set the filters as required by your setup (there is lots of content on this topic on the internet, try [Joshua Bardwell’s](https://www.youtube.com/channel/UCX3eufnI7A2I7IkKHZn8KSQ) youtube channel to start)
 * D-setpoint weight = 0
 * TPA = 0
 * V-Bat compensation ON
