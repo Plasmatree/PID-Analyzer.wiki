@@ -7,7 +7,7 @@ These are just examples I produced with a single 3" quad. Other quads might beha
 P is the proportional gain of the controller. Increasing it makes the controller react faster, but can lead to unwanted oscillations and over shoot. A defined edge by a minimal overshoot is often favourable compared to a smooth converging one. It relates to a faster and more defined reaction of the quad (‘locked in’-feeling) and leaves less work for the I-term to do.   
 ![Influence of P](https://github.com/Plasmatree/PID-Analyzer/blob/master/influence%20P.png)
 ## Influence of D
-D is the antagonist to P. It’s often falsely called ‘damping’ (which describes what is does in a certain range), while the correct name is ‘derivative’. It acts on the rate of change (which is the derivative) and thus counteracts the fast change produced by a high P. A too high D can lead to instabilities and oscillations as the system is perturbated. These will be visible by a ‘rougher’ plateau.
+D is the antagonist to P. It’s often falsely called ‘damping’ (which describes what it does in a certain range), while the correct name is ‘derivative’. It acts on the rate of change (which is the derivative) and thus counteracts the fast change produced by a high P. A too high D can lead to instabilities and oscillations as the system is perturbated. These will be visible by a ‘rougher’ plateau.
 ![Influence of D](https://github.com/Plasmatree/PID-Analyzer/blob/master/influence%20D.png)
 
 
