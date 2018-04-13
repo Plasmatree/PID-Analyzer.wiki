@@ -23,8 +23,6 @@ Best practice for the initial settings is:
 
 These settings will prohibit any dynamic modification of the PID parameters related to the style of your input while compensating for the indirect change caused by dropping battery volatge. Nevertheless, I encourage you to change theses at a later point to explore their influence! 
 
-## How to use this program:
-
 
 ## How to use this program:
 1. Record your log. Logs of 20s seem to give sufficient statistics. If it's slightly windy, longer logs can still give reasonable results. You can record multiple logs in one session: Each entry will yield a seperate plot.
