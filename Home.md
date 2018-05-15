@@ -21,7 +21,7 @@ Best practice for the initial settings is:
 * V-Bat compensation ON
 * Antigravity OFF
 
-These settings will prohibit any dynamic modification of the PID parameters related to the style of your input while compensating for the indirect change caused by dropping battery volatge. Nevertheless, I encourage you to change theses at a later point to explore their influence! 
+These settings will prohibit any dynamic modification of the PID parameters related to the style of your input while compensating for the indirect change caused by dropping battery voltage. Nevertheless, I encourage you to change theses at a later point to explore their influence! 
 
 
 ## How to use this program:
@@ -30,8 +30,6 @@ These settings will prohibit any dynamic modification of the PID parameters rela
 3. Run `PID-Analyzer.exe` (this takes some seconds, it sets up a complete virtual python environment). Either interactively enter your `.BBL` files (drop one or more logs into cmd), or pass your `.BBL` file(s) via flags, like `PID-Analyzer --log one.BBL --log two.BBL` directly when run in cli mode.
 4. The logs are separated into temp files, read, analyzed and temp files deleted again.
 5. A plot window opens and a `.png` image is saved automatically in the folder correspoding to you entered name (default is `\tmp`).
-
-The windows executable includes a virtual python environment and only requires you to drag and drop your Betaflight blackbox logfile into the cmd window.
 
 The windows executable includes a virtual python environment and only requires you to drag and drop your Betaflight blackbox logfile into the cmd window.
 
