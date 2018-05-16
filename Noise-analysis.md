@@ -13,6 +13,6 @@ This is very likely the reason for mid-throttle oscillations: The filters (espec
 * D-term does only exist on roll and pitch. Instead of D-term-yaw you get some statistics on your throttle usage. Useful to identify the length and style of flight.
 * On top of the right column you see your filter settings. If there are blank entries of stuff is missing, please post the log. Different firmwares and even versions have different names for the same things. 
 * Below you see the average (non-cumulative) spectrum, more or less independent of throttle usage. 
-* The blue line is the average filter transmission as calculated form gyro/debug. This means it shows you what’s happening between your debug point and PI(D).  In case it’s only a static notch, you will only see the static notch. If PT1 and dynamic notch are in between, you will see that (that’s the setting in this example). 
+* The blue line is the average filter transmission as calculated form gyro/debug. This means it shows you what’s happening between your debug point and PI(D).  In case it’s only a static notch, you will [only see the static notch](https://github.com/Plasmatree/PID-Analyzer/blob/master/2.5inch_example_noise_notch.png). If PT1 and dynamic notch are in between, you will see that (that’s the setting in this example). 
 
   
