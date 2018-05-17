@@ -7,6 +7,8 @@ If you look at the spectrum from a 30s long flight consisting mostly of 30% thro
  
 My guess is that this is most oftern the reason for mid-throttle oscillations: The filters (especially static notches!) are tuned to noise that happens at <50% throttle and everything is fine. Throttling up >50% changes the spectrum, the filters are less effective and consequently the signal to noise ratio at the PID controller goes down. This is even worse on a straight flight, since a steady quad means small signal for the gyro. Mid throttle oscillations are effectively happening within this window of uncertainty, resulting from noise on top of a flat signal. 
 
+If you think about it, you can also link it to propwash scenarios: Any time you provoke propwash, you do not only hit your own turbulences but also push the throttle which might increase noise and thus lower the signal quality that's passed to your PID.
+
 # The noise plot     
 ![Noise of a 3" quad ](https://github.com/Plasmatree/PID-Analyzer/blob/master/3inch_example_noise.png)
 * The colour plots represent the spectrum in relation to throttle input. 
