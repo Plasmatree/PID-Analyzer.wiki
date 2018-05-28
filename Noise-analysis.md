@@ -10,7 +10,7 @@ My guess is that this is most oftern the reason for mid-throttle oscillations: T
 If you think about it, you can also link it to propwash scenarios: Any time you provoke propwash, you do not only hit your own turbulences but also push the throttle which might increase noise and thus lower the signal quality that's passed to your PID.
 
 # The noise plot     
-![Noise of a 3" quad ](https://github.com/Plasmatree/PID-Analyzer/blob/master/3inch_example_noise.png)
+![Noise of a 3" quad ](https://github.com/Plasmatree/PID-Analyzer/blob/master/images/3inch_example_noise.png)
 * The colour plots represent the spectrum in relation to throttle input. 
 * The colour grading is on a logarithmic scale to improve details 10<sup>0</sup>=1, 10<sup>1</sup>=10, 10<sup>2</sup>=100…) 
 * Each column is plotted with the same colour scale (gyro roll can be compared with gyro pitch/yaw… etc.)
@@ -18,7 +18,7 @@ If you think about it, you can also link it to propwash scenarios: Any time you 
 * D-term does only exist on roll and pitch. Instead of D-term-yaw you get some statistics on your throttle usage. Useful to identify the length and style of flight.
 * On top of the right column you see your filter settings. If there are blank entries of stuff is missing, please post the log. Different firmwares and even versions have different names for the same things. 
 * Below you see the average (non-cumulative) spectrum, more or less independent of throttle usage. 
-* The blue line is the average filter transmission as calculated form gyro/debug. This means it shows you what’s happening between your debug point and PI(D).  In case it’s only a static notch, you will [only see the static notch](https://github.com/Plasmatree/PID-Analyzer/blob/master/2.5inch_example_noise_notch.png). If PT1 and dynamic notch are in between, you will see that (that’s the setting in this example). 
+* The blue line is the average filter transmission as calculated form gyro/debug. This means it shows you what’s happening between your debug point and PI(D).  In case it’s only a static notch, you will [only see the static notch](https://github.com/Plasmatree/PID-Analyzer/blob/master/images/2.5inch_example_noise_notch.png). If PT1 and dynamic notch are in between, you will see that (that’s the setting in this example). 
 ## Interpretation
 * Since the method in this program is non-cumulative, the absolute values should be comparable between quads and even different filters, independent of flight time and log rate! 
 * The diagonal ‘line’ is the motor noise. In the example above the gyro roll and pitch show little motor noise <50% throttle. This is the realm of the dynamic notch and it does its job. For throttle >50% the motor noise approaches 500hz, which is the limit of the dynamic notch. Suddenly we see much stronger noise. In a cumulative analysis it would seem less relevant since, as the throttle distribution plot tells us, throttle was most of the time <50%.  
