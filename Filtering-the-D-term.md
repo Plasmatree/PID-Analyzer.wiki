@@ -16,4 +16,5 @@ I imagine filtering the d-term is like putting bigger tires (for more top speed)
 
 I’m still not done testing myself, have limited resources and time. Take it as work in progress and as suggestion. So far, this method worked great for me (even with beat-up props I get less noise than ever) and wanted to share. 
 
-Opinions of different pilots with different setups will help a lot!
+If you've got a good reason why filters on the D-term are a good idea, please don't hesitate to tell me!
+Opinions of different pilots with different setups will help a lot. :)
