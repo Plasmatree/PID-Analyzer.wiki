@@ -15,6 +15,8 @@ My recommendation is to first tune your quad without d-setpoint-weight (0).
 If you got a nice edge without overshoot, add the d-setpoint-weight to make it crisp!
 Use the zoom or navigation cross to zoom into the plots and see if and where it overshoots.
 
-Keep in mind that the overshoot from too low D is different to overshoot from D-setpoint weight! The latter is related to rc-input and not to loop-input (it doesn't act on stuff like wind or propwash).    
+Keep in mind that the overshoot from too low D is different to overshoot from D-setpoint weight! The latter is related to rc-input and not to loop-input (it doesn't act on stuff like wind or propwash).
+
+Mathematically I guess the ideal setting would be if the area below 1 (during the rise) is equal to the area above 1 (during overshoot). It should indicate that it catches up perfectly. But that's something I'll have to crosscheck.     
  
  
