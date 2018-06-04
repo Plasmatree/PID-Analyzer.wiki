@@ -5,7 +5,7 @@ The P,I and D-terms of a PID controller have a very certain relation regarding p
 Any filter will add a phase shift (delay) to the signal, which is often different for different frequencies. 
 Adding this phase shift to the most time critical term changes the behaviour of the controller.
 ![Comparison of D-term LPF on or off](https://github.com/Plasmatree/PID-Analyzer/blob/master/images/d_lpf_comparison.png)
-In the example above, you see the separate terms of a PID controller that is hit by a 30hz sine wave. A 100hz pt1 lowpass filter on the D-term slightly lowers the amplitude (~0.95x) and adds ~16.7°   (1.5ms@30hz) phase shift (compare M. Spatz filter sheet 😉). As you can see the D-component is shifted closer to the P-term and the resulting sum is bigger than before. With a phase shift of 90° they will be on top of each other (Here: At 300hz it already has 71.6°).
+In the example above, you see the separate terms of a PID controller that is hit by a 30hz sine wave. A 100hz pt1 lowpass filter on the D-term slightly lowers the amplitude (~0.95x) and adds ~16.7°   (1.5ms@30hz) phase shift (compare M. Spatz filter sheet 😉). As you can see the D-component is shifted closer to the P-term and the resulting **sum is bigger than before** even though D is attenuated. With a phase shift of 90° they will be on top of each other (Here: At 300hz it already has 71.6°).
  
 I suspect that this might support feedback/resonance points (poles?) and cause instability.
 I imagine filtering the d-term is like putting bigger tires (for more top speed) on your sports car. But only at one side.
