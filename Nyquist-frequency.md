@@ -6,7 +6,7 @@ It is true that the max resolvable frequency of a digital signal is half the sam
 _Think of a rotating wheel and a strobe light. The rotation the wheel is the vibration in our system. The flash frequency of the strobe is the sampling rate and is constant. As the wheel speeds up, you see it rotating forward. As it approaches a certain speed (f<sub>rot</sub> = f<sub>strobe</sub>/2 = f<sub>N</sub>) it suddenly looks like it's slowing down, stopping and accelerating backwards. This happens at each multiple of f<sub>N</sub> as the wheel is going faster and faster._ 
 That's aliasing.   
 
-In a 2d spectrum this can easily fool you. In 3d spectrograms it can be far more obvious:  
+In a 2d spectrum this can easily fool you. In 3d spectrograms it might be more obvious:  
 ![Aliasing from too slow sampling](https://github.com/Plasmatree/PID-Analyzer/blob/master/images/aliasing.png)
 The prominent motor noise cannot be resolved as it exceeds ~500hz. The aliased result looks like it reflects at the upper edge of the spectrograms. Even though it's only visible at the motor noise, it happens everywhere! 
 The bigger the difference of sample frequency vs. gyro frequency, the more often this "reflection" happens, and aliased noise is "folded" into the result. 
