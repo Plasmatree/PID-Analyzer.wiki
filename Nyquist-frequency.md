@@ -3,7 +3,7 @@ You have probably often heard the phrase: "_If you want to look at noise at 500h
 It is true that the max resolvable frequency of a digital signal is half the sampling rate f<sub>N</sub>. But when we look at the spectrum, we want to get a suitable representation of the vibrations in our system and these also consist of frequencies >f<sub>N</sub>. The resulting effect is called "aliasing" and basically maps vibrations with >f<sub>N</sub> to frequencies <f<sub>N</sub>.
 
 **An analogy:**
-_Think of a rotating wheel and a strobe light. The rotation the wheel is the vibration in our system. The flash frequency of the strobe is the sampling rate and is constant. As the wheel speeds up, you see it rotating forward. As it approaches a certain speed f<sub>rot</sub> = f<sub>strobe</sub>/2 = f<sub>N</sub>) it suddenly looks like it's slowing down, stopping and accelerating backwards. This happens at each multiple of f~N~ as the wheel is going faster and faster._ 
+_Think of a rotating wheel and a strobe light. The rotation the wheel is the vibration in our system. The flash frequency of the strobe is the sampling rate and is constant. As the wheel speeds up, you see it rotating forward. As it approaches a certain speed f<sub>rot</sub> = f<sub>strobe</sub>/2 = f<sub>N</sub>) it suddenly looks like it's slowing down, stopping and accelerating backwards. This happens at each multiple of f<sub>N</sub> as the wheel is going faster and faster._ 
 That's aliasing.   
 
 In a 2d spectrum this can easily fool you. In 3d spectrograms it can be far more obvious:  
