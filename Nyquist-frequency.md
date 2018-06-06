@@ -8,7 +8,7 @@ That's aliasing.
 
 In a 2d spectrum this can easily fool you. In 3d spectrograms it might be more obvious:  
 ![Aliasing from too slow sampling](https://github.com/Plasmatree/PID-Analyzer/blob/master/images/aliasing.png)
-The prominent motor noise cannot be resolved as it exceeds ~500hz. The aliased result looks like it reflects at the upper edge of the spectrograms. Even though it's only visible at the motor noise, it happens everywhere! 
+The prominent motor noise cannot be resolved as it exceeds ~500hz. The aliased result looks like it is reflected at the upper edge of the spectrograms. Even though it's only visible at the motor noise, it happens everywhere! 
 The bigger the difference of sample frequency vs. gyro frequency, the more often this "reflection" happens, and aliased noise is "folded" into the result. 
 
 __Logging 32khz gyro at 2khz means 16 "reflections" --> even low-level noise adds up and results in a way higher baseline than the system really experiences.__
