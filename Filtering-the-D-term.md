@@ -1,4 +1,3 @@
-# Filtering the D-term
 There is a current trend to add more filtering to the D-term. Here is why I think it is a bad idea to filter the D-term **at all**:
 
 The P,I and D-terms of a PID controller have a very certain relation regarding phase, which is fundamental to how it works. 
